@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khyathi Sri | Portfolio</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #FFF6E9;
+            color: #1E2A3A;
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: #F4A688;
+            font-weight: 600;
+        }
+
+        .navbar a {
+            color: #1E2A3A !important;
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 60px 0;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+        }
+
+        .hero p {
+            color: #555;
+        }
+
+        .btn-custom {
+            background-color: #F4A688;
+            border: none;
+            color: #1E2A3A;
+            font-weight: 600;
+            padding: 10px 20px;
+            border-radius: 10px;
+        }
+
+        .btn-custom:hover {
+            background-color: #e89573;
+        }
+
+        /* About */
+        .about {
+            background-color: #4D9AA8;
+            color: white;
+            padding: 60px 0;
+        }
+
+        .about p {
+            max-width: 600px;
+            margin: auto;
+        }
+
+        .about .btn {
+            background-color: #FFE0CC;
+            color: #1E2A3A;
+            font-weight: 600;
+        }
+
+        /* Projects */
+        .projects {
+            padding: 60px 0;
+        }
+
+        .project-card {
+            background-color: #CFE8E5;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            transition: 0.3s;
+            height: 100%;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .project-card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        .project-card h5 {
+            font-weight: 600;
+        }
+
+        /* Skills */
+        .skills {
+            background-color: #F4A688;
+            padding: 50px 0;
+        }
+
+        .skill-bar {
+            height: 10px;
+            background-color: #fff;
+            border-radius: 20px;
+            overflow: hidden;
+            margin-bottom: 10px;
+        }
+
+        .skill-fill {
+            height: 100%;
+            background-color: #1E2A3A;
+            border-radius: 20px;
+        }
+
+        /* Contact */
+        .contact {
+            background-color: #FFF6E9;
+            padding: 60px 0;
+        }
+
+        .contact input,
+        .contact textarea {
+            border-radius: 10px;
+            border: 1px solid #ccc;
+        }
+
+        .contact button {
+            background-color: #4D9AA8;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            padding: 10px 20px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #4D9AA8;
+            text-align: center;
+            padding: 15px;
+        }
+
+        footer a {
+            color: #1E2A3A;
+            font-size: 20px;
+            margin: 0 10px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        footer a:hover {
+            color: #FFF6E9;
+        }
+
+        /* Responsive tweaks */
+        @media (max-width: 768px) {
+            .hero img {
+                margin-top: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="#">Khyathi Sri</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container text-center text-md-start">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h1>Hi, I’m <span class="text">Khyathi Sri</span></h1>
+                    <p>A Frontend Developer passionate about creating beautiful and responsive web experiences.</p>
+                    <button class="btn btn-custom">View My Work</button>
+                </div>
+                <div class="col-md-6 text-center">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUD73jE8CM0cDtlOVJSGv55Vstb1iLQIJfltwWjk7aEqYQ9YBQeSDMGaNjtX20Rx6ZbbA&usqp=CAU"
+                        alt="Profile" class="img-fluid rounded-circle" width="250">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about text-center">
+        <div class="container">
+            <h2 style="color: #1E2A3A;">About Me</h2>
+            <p>I’m a dedicated Frontend Developer skilled in HTML, CSS, Bootstrap, JavaScript, and React, passionate
+                about crafting clean, responsive, and user-friendly web interfaces. I love turning ideas into visually
+                engaging and functional designs while focusing on performance, accessibility, and modern web standards.
+            </p>
+            <a href="./Khyathi 's Resume  _compressed.pdf"><button class="btn">Download Resume</button></a>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects text-center">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="row mt-4">
+
+                <div class="col-md-4 mb-4">
+                    <div class="project-card">
+                        <img src="https://img.freepik.com/free-vector/people-walking-sitting-hospital-building-city-clinic-glass-exterior-flat-vector-illustration-medical-help-emergency-architecture-healthcare-concept_74855-10130.jpg?semt=ais_hybrid&w=740&q=80"
+                            alt="Hospital Management Project">
+                        <h5>Hospital Management</h5>
+                        <p>Responsive web app for managing hospital data, appointments, and staff efficiently.</p>
+                        <a href="https://hospital-management-eight-livid.vercel.app/"> <button
+                                class="btn btn-sm btn-outline-dark">Demo</button></a>
+                        <a href="https://github.com/khyathisri2128/hospital-management"><button
+                                class="btn btn-sm btn-outline-dark">Code</button></a>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="project-card">
+                        <img src="https://m.media-amazon.com/images/S/aplus-media-library-service-media/a8c3246b-c3bf-46f0-aea7-4a86f3fbb2d6.__CR0,0,970,600_PT0_SX970_V1___.jpg"
+                            alt="GIVA Website">
+                        <h5>GIVA Website</h5>
+                        <p>A stylish jewelry e-commerce platform built using HTML, CSS, and Bootstrap.</p>
+                        <a href="https://giva-neon.vercel.app/"><button
+                                class="btn btn-sm btn-outline-dark">Demo</button></a>
+                        <a href="https://github.com/khyathisri2128/giva"><button
+                                class="btn btn-sm btn-outline-dark">Code</button></a>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="project-card">
+                        <img src="https://t4.ftcdn.net/jpg/00/51/43/65/360_F_51436562_GRSAKMC2RXSjtbM5CEz0NVDQr704OaGV.jpg"
+                            alt="Todo List App">
+                        <h5>ToDo List</h5>
+                        <p>Interactive React-based app to organize daily tasks.</p>
+                        <a href="https://todo-list-five-smoky-68.vercel.app/"><button
+                                class="btn btn-sm btn-outline-dark">Demo</button></a>
+                        <a href="https://github.com/khyathisri2128/todo"><button
+                                class="btn btn-sm btn-outline-dark">Code</button></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills text-center">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="mt-4 text-start mx-auto" style="max-width:400px;">
+                <p>HTML</p>
+                <div class="skill-bar">
+                    <div class="skill-fill" style="width:100%;"></div>
+                </div>
+                <p>CSS</p>
+                <div class="skill-bar">
+                    <div class="skill-fill" style="width:100%;"></div>
+                </div>
+                <p>JavaScript</p>
+                <div class="skill-bar">
+                    <div class="skill-fill" style="width:90%;"></div>
+                </div>
+                <p>React</p>
+                <div class="skill-bar">
+                    <div class="skill-fill" style="width:85%;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="row justify-content-center align-items-center">
+                <div class="col-md-6">
+                    <h2>Contact</h2>
+                    <form>
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Name">
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" placeholder="Email">
+                        </div>
+                        <div class="mb-3">
+                            <textarea rows="3" class="form-control" placeholder="Message"></textarea>
+                        </div>
+                        <button type="submit">Send</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <a href="https://github.com/khyathisri2128"><i class="fa-brands fa-github"></i></a>
+        <a href="#"><i class="fas fa-envelope"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
